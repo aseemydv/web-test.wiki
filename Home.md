@@ -1,8 +1,8 @@
 Welcome to the web-test wiki!
 
 ***
-**# SOURCE**
-### **Project features 5 classes, namely:**
+### ** SOURCE**
+ **Project features 5 classes, namely:**
 1. PageSetup.Java - Covers up all the testcases for different browser the web application needs to be tested on.
 2. PageObjects -
     * BasePageObjects.java - Contains all the page objects, locators for the components that are required while testing the website functionality.
@@ -19,7 +19,7 @@ Welcome to the web-test wiki!
  * The testsuite reprsentation in testng, encompasses the details like URL and browsername for running the test.
 
 
-**DIRECTORIES**
+### **DIRECTORIES**
 **Resources:**
 *  Contains the webdriver executables for Chrome, Edge and InternetExplorer browsers
 
