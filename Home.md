@@ -1,7 +1,7 @@
 Welcome to the web-test wiki!
 
 ***
-### ** SOURCE**
+### **SOURCE**
  **Project features 5 classes, namely:**
 1. PageSetup.Java - Covers up all the testcases for different browser the web application needs to be tested on.
 2. PageObjects -
